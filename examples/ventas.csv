@@ -1,0 +1,5 @@
+id,fecha,cliente,pais,monto,activo
+1,2026-01-05,Ana,AR,1200.50,1
+2,2026-01-06,Beto,UY,300.00,0
+3,2026-02-11,Carla,AR,87.25,1
+4,2026-02-12,Dario,CL,4500.00,1

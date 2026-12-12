@@ -1,0 +1,4 @@
+SELECT * FROM ventas LIMIT 10;
+CREATE TABLE clientes (id SERIAL PRIMARY KEY, nombre TEXT, datos JSONB);
+SELECT pais, COUNT(*) FROM ventas GROUP BY pais;
+SELECT * FROM (SELECT id, ROW_NUMBER() OVER (PARTITION BY pais ORDER BY monto DESC) rn FROM ventas) t WHERE rn = 1;
